@@ -1,0 +1,18 @@
+{
+ "A": {
+  "FPPR_max_abs_diff": 6.487309656133533e-08,
+  "XGB_BB_max_abs_diff": 2.973403934181107e-08,
+  "XGB_BB_FPPR_max_abs_diff": 2.9724121053398278e-08,
+  "FPPR_tta_max_abs_diff": 7.934010159971194e-08,
+  "XGB_BB_tta_max_abs_diff": 2.971420287600779e-08,
+  "XGB_BB_FPPR_tta_max_abs_diff": 2.9786682120835906e-08
+ },
+ "B": {
+  "FPPR_max_abs_diff": 6.92588832951202e-08,
+  "XGB_BB_max_abs_diff": 2.973403934181107e-08,
+  "XGB_BB_FPPR_max_abs_diff": 2.9683685287551498e-08,
+  "FPPR_tta_max_abs_diff": 7.75634518834778e-08,
+  "XGB_BB_tta_max_abs_diff": 2.9663848821748218e-08,
+  "XGB_BB_FPPR_tta_max_abs_diff": 2.975158686080448e-08
+ }
+}

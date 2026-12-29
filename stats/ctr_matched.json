@@ -1,0 +1,150 @@
+{
+ "nih_test": {
+  "n_total": 628,
+  "n_qc_pass": 623,
+  "n_patients_qc_pass": 497,
+  "qc_pass_class_counts": {
+   "cardiomegaly": 169,
+   "non_cardiomegaly": 454
+  },
+  "excluded": [
+   {
+    "file": "Non_Cardiomegaly/00000506_011.png",
+    "y_true": 0,
+    "outcome": "TN",
+    "qc_reason": "mask jantung kosong/kecil"
+   },
+   {
+    "file": "Non_Cardiomegaly/00011140_012.png",
+    "y_true": 0,
+    "outcome": "TN",
+    "qc_reason": "CTR di luar rentang fisiologis (0.23)"
+   },
+   {
+    "file": "Non_Cardiomegaly/00016009_042.png",
+    "y_true": 0,
+    "outcome": "TN",
+    "qc_reason": "mask jantung kosong/kecil"
+   },
+   {
+    "file": "Non_Cardiomegaly/00017158_011.png",
+    "y_true": 0,
+    "outcome": "TN",
+    "qc_reason": "mask jantung kosong/kecil"
+   },
+   {
+    "file": "Non_Cardiomegaly/00017424_002.png",
+    "y_true": 0,
+    "outcome": "TN",
+    "qc_reason": "CTR di luar rentang fisiologis (0.15)"
+   }
+  ],
+  "auc_ctr": 0.8466947319031358,
+  "auc_ctr_ci": [
+   0.7922635344032016,
+   0.8930720365724436
+  ],
+  "auc_model_same_cases": 0.8947553632406225,
+  "auc_model_ci": [
+   0.8619494332463886,
+   0.9217553589153715
+  ],
+  "auc_model_all_628": 0.8951154426267548,
+  "dAUC_model_minus_ctr": 0.048060631337486726,
+  "dAUC_ci": [
+   -0.00021765021409403054,
+   0.10623242754440797
+  ],
+  "dAUC_p": 0.07296351824087956,
+  "spearman_rho": 0.6859859604360473,
+  "spearman_rho_ci": [
+   0.626414681115456,
+   0.7369300013741631
+  ],
+  "median_ctr_cardio_minus_non": 0.08334284382976997,
+  "median_diff_ci": [
+   0.06931006958095746,
+   0.0964743809032602
+  ],
+  "median_diff_p": 0.0004997501249375312,
+  "median_ctr_FN_minus_TP": -0.028258391288052298,
+  "FN_TP_ci": [
+   -0.0538350440710451,
+   -0.007481421109416676
+  ],
+  "FN_TP_p": 0.018490754622688656,
+  "medians": {
+   "TP": 0.5255681818181818,
+   "FN": 0.49730979053012947,
+   "FP": 0.4961832061068702,
+   "TN": 0.431438127090301
+  },
+  "n_by_outcome": {
+   "TP": 117,
+   "FN": 52,
+   "FP": 47,
+   "TN": 407
+  },
+  "rule_0.50": {
+   "sensitivity": 0.6331360946745562,
+   "specificity": 0.8414096916299559
+  },
+  "clustering": "patient-cluster bootstrap, 2000 resamples, seed 42"
+ },
+ "chexpert_B": {
+  "n_total": 2000,
+  "n_qc_pass": 1976,
+  "qc_pass_class_counts": {
+   "cardiomegaly": 985,
+   "non_cardiomegaly": 991
+  },
+  "excluded_by_class": {
+   "1": 15,
+   "0": 9
+  },
+  "excluded_by_view": {
+   "AP": 23,
+   "PA": 1
+  },
+  "auc_ctr": 0.7322726876917639,
+  "auc_ctr_ci": [
+   0.7105887605104872,
+   0.7545743510916758
+  ],
+  "auc_model_same_cases": 0.7222945596664396,
+  "auc_model_ci": [
+   0.6999947146289881,
+   0.7433019165785358
+  ],
+  "auc_model_all_2000": 0.7195290000000001,
+  "dAUC_model_minus_ctr": -0.009978128025324273,
+  "dAUC_ci": [
+   -0.0357297245292602,
+   0.015333875075290826
+  ],
+  "dAUC_p": 0.4622688655672164,
+  "by_view": {
+   "PA": {
+    "n": 373,
+    "n_cardio": 156,
+    "auc_ctr": 0.8258743944227815,
+    "auc_model": 0.8032317145220371,
+    "median_ctr_cardio": 0.5357616521409625,
+    "median_ctr_non": 0.4539748953974895,
+    "rule_0.50_sens": 0.7371794871794872,
+    "rule_0.50_spec": 0.7972350230414746
+   },
+   "AP": {
+    "n": 1603,
+    "n_cardio": 829,
+    "auc_ctr": 0.7144406728943998,
+    "auc_model": 0.705873643722551,
+    "median_ctr_cardio": 0.5762081784386617,
+    "median_ctr_non": 0.5170109788430399,
+    "rule_0.50_sens": 0.8287092882991556,
+    "rule_0.50_spec": 0.4082687338501292
+   }
+  },
+  "clustering": "one image per patient; ordinary bootstrap = patient bootstrap"
+ }
+}

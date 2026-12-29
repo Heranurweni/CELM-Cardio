@@ -1,7 +1,7 @@
 {
   "title": "CELM-Cardio: code and results for heterogeneous CNN ensemble cardiomegaly classification with leakage-controlled evaluation and external validation",
   "upload_type": "software",
-  "description": "Code, patient-level split manifest, experiment configuration, per-image predictions (NIH ChestX-ray14 validation/meta/test and CheXpert cohorts A/B), metrics, statistical tests, automated CTR measurements, training logs, XGBoost meta-learners and figures for the article submitted to the International Journal of Intelligent Engineering and Systems (Paper ID 20266157). Chest radiographs are not redistributed.",
+  "description": "Code, patient-level split manifest, experiment configuration, per-image predictions (NIH ChestX-ray14 validation/meta/test and CheXpert cohorts A/B), metrics, statistical tests, automated CTR measurements, training logs, XGBoost meta-learners and figures for the article submitted to the International Journal of Intelligent Engineering and Systems (Paper ID 20267257). Version 1.1 adds verification scripts, a robustness analysis with three training seeds (retuned EfficientNetB4, two-backbone ensemble, ConvNeXt-Tiny comparator, inference cost) and a blinded radiologist validation of the automated CTR. Chest radiographs are not redistributed.",
   "creators": [
     {
       "name": "Heranurweni, Sri",
@@ -31,5 +31,6 @@
   ],
   "license": "MIT",
   "access_right": "open",
-  "notes": "This work was supported by the internal Scholarship Program of Universitas Semarang, Indonesia (No. 2475/USM.H/I/2023)."
+  "notes": "This work was supported by the internal Scholarship Program of Universitas Semarang, Indonesia (No. 2475/USM.H/I/2023).",
+  "version": "v1.1"
 }

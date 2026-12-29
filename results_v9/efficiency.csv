@@ -1,0 +1,11 @@
+,params_M,file_MB,gpu_ms_batch1,gpu_ms_per_img_batch32,cpu_ms_batch1
+EfficientNetB4,20.18,231.85,24.69,5.09,146.96
+DenseNet121,8.75,101.25,23.67,3.78,118.19
+ResNet50V2,26.33,301.78,11.37,3.0,106.03
+EfficientNetB4-tuned,20.18,230.76,17.53,5.05,145.98
+ConvNeXtTiny,29.27,335.63,13.94,6.75,459.38
+Ensemble 3 backbone (FPPR),55.27,634.88,59.72,11.86,371.18
+Ensemble 2 backbone (FPPR),35.09,403.03,35.03,6.78,224.21
+ResNet50V2 + TTA (×5),26.33,301.78,56.83,14.99,530.14
+Ensemble 3 backbone (FPPR) + TTA (×5),55.27,634.88,298.61,59.3,1855.89
+Ensemble 2 backbone (FPPR) + TTA (×5),35.09,403.03,175.16,33.88,1121.07

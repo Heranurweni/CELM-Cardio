@@ -1,0 +1,26 @@
+{
+ "seeds": [
+  42,
+  1,
+  2
+ ],
+ "n_boot": 2000,
+ "tta_n": 5,
+ "tuned_eff": {
+  "freeze_bn_phase2": true,
+  "lr_fine": 0.0001
+ },
+ "comparator": "ConvNeXtTiny (ImageNet), same head and recipe",
+ "smoke": false,
+ "env": {
+  "python": "3.13.18",
+  "tensorflow": "2.22.0",
+  "keras": "3.15.1",
+  "sklearn": "1.6.1",
+  "xgboost": "3.4.1",
+  "gpu": [
+   "/physical_device:GPU:0"
+  ],
+  "gpu_name": "Tesla T4"
+ }
+}

@@ -1,0 +1,101 @@
+code,source,set,file,view,y_true,ok,qc_reason,MHD,MTD,CTR,band
+R001,CheXpert,chexpert_B,Non_Cardiomegaly/patient03203_study1_view1_frontal.jpg,AP,0,True,,245.0,353.0,0.6940509915014165,other
+R002,NIH,test,Cardiomegaly/00003700_001.png,PA,1,True,,165.0,297.0,0.5555555555555556,other
+R003,NIH,test,Non_Cardiomegaly/00011140_012.png,AP,0,False,CTR di luar rentang fisiologis (0.23),69.0,298.0,0.2315436241610738,qc_fail
+R004,NIH,test,Non_Cardiomegaly/00025131_001.png,PA,0,True,,164.0,325.0,0.5046153846153846,borderline
+R005,CheXpert,chexpert_B,Non_Cardiomegaly/patient62313_study1_view1_frontal.jpg,AP,0,True,,164.0,324.0,0.5061728395061729,borderline
+R006,NIH,test,Cardiomegaly/00013635_002.png,PA,1,True,,204.0,360.0,0.5666666666666667,other
+R007,NIH,test,Cardiomegaly/00006317_003.png,PA,1,True,,198.0,420.0,0.4714285714285714,borderline
+R008,CheXpert,chexpert_B,Cardiomegaly/patient26070_study1_view1_frontal.jpg,AP,1,True,,105.0,389.0,0.2699228791773779,other
+R009,CheXpert,chexpert_B,Cardiomegaly/patient59219_study1_view1_frontal.jpg,AP,1,True,,194.0,365.0,0.5315068493150685,borderline
+R010,NIH,test,Non_Cardiomegaly/00019825_003.png,PA,0,True,,179.0,467.0,0.3832976445396145,other
+R011,CheXpert,chexpert_B,Cardiomegaly/patient26229_study1_view1_frontal.jpg,AP,1,True,,154.0,345.0,0.4463768115942029,other
+R012,CheXpert,chexpert_B,Non_Cardiomegaly/patient38559_study1_view1_frontal.jpg,AP,0,True,,206.0,360.0,0.5722222222222222,other
+R013,CheXpert,chexpert_B,Cardiomegaly/patient40839_study2_view1_frontal.jpg,AP,1,False,CTR di luar rentang fisiologis (0.11),33.0,305.0,0.1081967213114754,qc_fail
+R014,NIH,test,Non_Cardiomegaly/00006325_001.png,AP,0,True,,157.0,327.0,0.4801223241590214,borderline
+R015,CheXpert,chexpert_B,Cardiomegaly/patient45794_study2_view1_frontal.jpg,AP,1,False,CTR di luar rentang fisiologis (0.21),87.0,414.0,0.2101449275362318,qc_fail
+R016,CheXpert,chexpert_B,Non_Cardiomegaly/patient53504_study1_view1_frontal.jpg,AP,0,True,,200.0,480.0,0.4166666666666667,other
+R017,CheXpert,chexpert_B,Non_Cardiomegaly/patient10753_study1_view1_frontal.jpg,PA,0,True,,181.0,404.0,0.448019801980198,other
+R018,NIH,test,Cardiomegaly/00017490_000.png,PA,1,True,,164.0,340.0,0.4823529411764706,borderline
+R019,CheXpert,chexpert_B,Cardiomegaly/patient18213_study2_view1_frontal.jpg,PA,1,True,,244.0,452.0,0.5398230088495575,borderline
+R020,NIH,test,Non_Cardiomegaly/00019390_001.png,PA,0,True,,134.0,322.0,0.4161490683229814,other
+R021,CheXpert,chexpert_B,Non_Cardiomegaly/patient30620_study3_view1_frontal.jpg,AP,0,True,,168.0,371.0,0.4528301886792453,borderline
+R022,CheXpert,chexpert_B,Cardiomegaly/patient30917_study1_view1_frontal.jpg,PA,1,True,,238.0,464.0,0.5129310344827587,borderline
+R023,NIH,test,Non_Cardiomegaly/00029100_000.png,PA,0,True,,204.0,427.0,0.477751756440281,borderline
+R024,CheXpert,chexpert_B,Non_Cardiomegaly/patient03207_study1_view1_frontal.jpg,PA,0,True,,240.0,403.0,0.5955334987593052,other
+R025,CheXpert,chexpert_B,Non_Cardiomegaly/patient26050_study1_view1_frontal.jpg,PA,0,True,,156.0,436.0,0.3577981651376147,other
+R026,NIH,test,Cardiomegaly/00017362_004.png,AP,1,True,,147.0,295.0,0.4983050847457627,borderline
+R027,NIH,test,Non_Cardiomegaly/00028844_016.png,AP,0,True,,125.0,317.0,0.3943217665615142,other
+R028,CheXpert,chexpert_B,Non_Cardiomegaly/patient04459_study1_view1_frontal.jpg,AP,0,True,,242.0,439.0,0.55125284738041,other
+R029,NIH,test,Non_Cardiomegaly/00007558_010.png,AP,0,True,,141.0,316.0,0.4462025316455696,other
+R030,NIH,test,Non_Cardiomegaly/00003064_012.png,AP,0,True,,176.0,386.0,0.4559585492227979,borderline
+R031,NIH,test,Non_Cardiomegaly/00017424_002.png,AP,0,False,CTR di luar rentang fisiologis (0.15),42.0,281.0,0.1494661921708185,qc_fail
+R032,NIH,test,Non_Cardiomegaly/00020654_011.png,AP,0,True,,169.0,388.0,0.4355670103092783,other
+R033,CheXpert,chexpert_B,Cardiomegaly/patient11922_study3_view1_frontal.jpg,PA,1,True,,213.0,374.0,0.56951871657754,other
+R034,CheXpert,chexpert_B,Cardiomegaly/patient18254_study1_view1_frontal.jpg,AP,1,True,,189.0,411.0,0.4598540145985401,borderline
+R035,CheXpert,chexpert_B,Cardiomegaly/patient27349_study1_view1_frontal.jpg,PA,1,True,,259.0,452.0,0.5730088495575221,other
+R036,NIH,test,Non_Cardiomegaly/00017158_045.png,AP,0,True,,190.0,400.0,0.475,borderline
+R037,CheXpert,chexpert_B,Non_Cardiomegaly/patient27979_study1_view1_frontal.jpg,PA,0,True,,260.0,473.0,0.5496828752642706,borderline
+R038,CheXpert,chexpert_B,Cardiomegaly/patient49794_study6_view1_frontal.jpg,AP,1,True,,237.0,406.0,0.583743842364532,other
+R039,CheXpert,chexpert_B,Non_Cardiomegaly/patient05568_study3_view1_frontal.jpg,AP,0,True,,257.0,477.0,0.5387840670859538,borderline
+R040,CheXpert,chexpert_B,Non_Cardiomegaly/patient32721_study1_view1_frontal.jpg,AP,0,True,,207.0,383.0,0.5404699738903395,borderline
+R041,CheXpert,chexpert_B,Cardiomegaly/patient04969_study1_view1_frontal.jpg,AP,1,True,,220.0,378.0,0.582010582010582,other
+R042,NIH,test,Cardiomegaly/00006624_003.png,PA,1,True,,202.0,367.0,0.5504087193460491,other
+R043,NIH,test,Cardiomegaly/00015494_001.png,PA,1,True,,184.0,323.0,0.5696594427244582,other
+R044,CheXpert,chexpert_B,Non_Cardiomegaly/patient26054_study1_view1_frontal.jpg,PA,0,True,,168.0,400.0,0.42,other
+R045,CheXpert,chexpert_B,Non_Cardiomegaly/patient32584_study1_view1_frontal.jpg,AP,0,False,mask jantung kosong/kecil,,,,qc_fail
+R046,NIH,test,Cardiomegaly/00019880_005.png,PA,1,True,,204.0,350.0,0.5828571428571429,other
+R047,NIH,test,Cardiomegaly/00028871_003.png,PA,1,True,,227.0,403.0,0.5632754342431762,other
+R048,CheXpert,chexpert_B,Cardiomegaly/patient05277_study1_view1_frontal.jpg,PA,1,True,,201.0,396.0,0.5075757575757576,borderline
+R049,NIH,test,Non_Cardiomegaly/00000671_000.png,PA,0,True,,98.0,315.0,0.3111111111111111,other
+R050,CheXpert,chexpert_B,Non_Cardiomegaly/patient03509_study1_view1_frontal.jpg,PA,0,True,,178.0,388.0,0.4587628865979381,borderline
+R051,NIH,test,Non_Cardiomegaly/00019285_002.png,AP,0,True,,184.0,418.0,0.4401913875598086,other
+R052,NIH,test,Cardiomegaly/00028509_008.png,AP,1,True,,187.0,330.0,0.5666666666666667,other
+R053,CheXpert,chexpert_B,Cardiomegaly/patient42113_study3_view1_frontal.jpg,AP,1,True,,257.0,474.0,0.5421940928270043,borderline
+R054,CheXpert,chexpert_B,Cardiomegaly/patient23782_study1_view1_frontal.jpg,PA,1,True,,229.0,395.0,0.579746835443038,other
+R055,CheXpert,chexpert_B,Non_Cardiomegaly/patient34446_study1_view1_frontal.jpg,PA,0,True,,247.0,505.0,0.4891089108910891,borderline
+R056,CheXpert,chexpert_B,Cardiomegaly/patient24935_study1_view1_frontal.jpg,PA,1,True,,219.0,412.0,0.5315533980582524,borderline
+R057,NIH,test,Cardiomegaly/00016034_002.png,AP,1,True,,205.0,396.0,0.5176767676767676,borderline
+R058,CheXpert,chexpert_B,Cardiomegaly/patient30573_study1_view1_frontal.jpg,PA,1,True,,278.0,438.0,0.634703196347032,other
+R059,NIH,test,Cardiomegaly/00006808_008.png,AP,1,True,,227.0,333.0,0.6816816816816816,other
+R060,NIH,test,Cardiomegaly/00002434_001.png,AP,1,True,,185.0,287.0,0.6445993031358885,other
+R061,NIH,test,Non_Cardiomegaly/00016490_004.png,PA,0,True,,195.0,393.0,0.4961832061068702,borderline
+R062,NIH,test,Non_Cardiomegaly/00001907_001.png,PA,0,True,,163.0,366.0,0.4453551912568306,other
+R063,NIH,test,Non_Cardiomegaly/00006123_003.png,PA,0,True,,150.0,406.0,0.3694581280788177,other
+R064,NIH,test,Cardiomegaly/00023158_000.png,PA,1,True,,199.0,430.0,0.4627906976744186,borderline
+R065,NIH,test,Cardiomegaly/00015202_000.png,AP,1,True,,209.0,338.0,0.6183431952662722,other
+R066,NIH,test,Cardiomegaly/00006808_002.png,AP,1,True,,222.0,339.0,0.6548672566371682,other
+R067,NIH,test,Non_Cardiomegaly/00016009_042.png,AP,0,False,mask jantung kosong/kecil,,,,qc_fail
+R068,CheXpert,chexpert_B,Cardiomegaly/patient02547_study1_view1_frontal.jpg,PA,1,True,,239.0,413.0,0.5786924939467313,other
+R069,NIH,test,Non_Cardiomegaly/00027782_001.png,AP,0,True,,167.0,308.0,0.5422077922077922,borderline
+R070,CheXpert,chexpert_B,Cardiomegaly/patient47362_study1_view1_frontal.jpg,AP,1,True,,350.0,489.0,0.7157464212678937,other
+R071,CheXpert,chexpert_B,Cardiomegaly/patient56229_study1_view1_frontal.jpg,AP,1,True,,205.0,398.0,0.5150753768844221,borderline
+R072,CheXpert,chexpert_B,Non_Cardiomegaly/patient20960_study1_view1_frontal.jpg,AP,0,True,,258.0,413.0,0.6246973365617433,other
+R073,NIH,test,Non_Cardiomegaly/00002576_015.png,AP,0,True,,139.0,321.0,0.4330218068535825,other
+R074,CheXpert,chexpert_B,Non_Cardiomegaly/patient30878_study1_view1_frontal.jpg,PA,0,True,,197.0,465.0,0.4236559139784946,other
+R075,NIH,test,Non_Cardiomegaly/00007569_003.png,PA,0,True,,222.0,456.0,0.4868421052631579,borderline
+R076,CheXpert,chexpert_B,Cardiomegaly/patient33993_study1_view1_frontal.jpg,PA,1,True,,234.0,422.0,0.5545023696682464,other
+R077,CheXpert,chexpert_B,Non_Cardiomegaly/patient01701_study1_view1_frontal.jpg,PA,0,True,,226.0,465.0,0.4860215053763441,borderline
+R078,NIH,test,Non_Cardiomegaly/00009663_000.png,PA,0,True,,181.0,406.0,0.4458128078817734,other
+R079,NIH,test,Non_Cardiomegaly/00001836_124.png,AP,0,True,,175.0,352.0,0.4971590909090909,borderline
+R080,NIH,test,Non_Cardiomegaly/00025964_007.png,AP,0,True,,166.0,380.0,0.4368421052631579,other
+R081,NIH,test,Cardiomegaly/00006808_012.png,AP,1,True,,218.0,333.0,0.6546546546546547,other
+R082,NIH,test,Non_Cardiomegaly/00002763_010.png,PA,0,True,,181.0,367.0,0.4931880108991825,borderline
+R083,CheXpert,chexpert_B,Cardiomegaly/patient06655_study1_view1_frontal.jpg,AP,1,True,,148.0,372.0,0.3978494623655914,other
+R084,NIH,test,Cardiomegaly/00001268_000.png,PA,1,True,,204.0,413.0,0.4939467312348668,borderline
+R085,NIH,test,Cardiomegaly/00004822_042.png,AP,1,True,,192.0,357.0,0.5378151260504201,borderline
+R086,CheXpert,chexpert_B,Non_Cardiomegaly/patient20091_study1_view1_frontal.jpg,AP,0,True,,231.0,415.0,0.5566265060240964,other
+R087,CheXpert,chexpert_B,Cardiomegaly/patient36313_study7_view1_frontal.jpg,AP,1,False,paru tidak lengkap,,,,qc_fail
+R088,NIH,test,Non_Cardiomegaly/00017158_011.png,AP,0,False,mask jantung kosong/kecil,,,,qc_fail
+R089,CheXpert,chexpert_B,Non_Cardiomegaly/patient48340_study2_view1_frontal.jpg,AP,0,True,,201.0,405.0,0.4962962962962963,borderline
+R090,CheXpert,chexpert_B,Non_Cardiomegaly/patient23853_study1_view1_frontal.jpg,PA,0,True,,192.0,443.0,0.4334085778781038,other
+R091,CheXpert,chexpert_B,Non_Cardiomegaly/patient05927_study1_view1_frontal.jpg,PA,0,True,,216.0,432.0,0.5,borderline
+R092,CheXpert,chexpert_B,Cardiomegaly/patient37659_study1_view1_frontal.jpg,AP,1,False,mask jantung kosong/kecil,,,,qc_fail
+R093,NIH,test,Cardiomegaly/00016034_003.png,AP,1,True,,152.0,314.0,0.4840764331210191,borderline
+R094,NIH,test,Cardiomegaly/00023003_002.png,AP,1,True,,184.0,388.0,0.4742268041237113,borderline
+R095,CheXpert,chexpert_B,Non_Cardiomegaly/patient57147_study1_view1_frontal.jpg,AP,0,True,,211.0,374.0,0.5641711229946524,other
+R096,CheXpert,chexpert_B,Cardiomegaly/patient45802_study2_view1_frontal.jpg,AP,1,True,,190.0,387.0,0.4909560723514212,borderline
+R097,CheXpert,chexpert_B,Cardiomegaly/patient30509_study1_view1_frontal.jpg,PA,1,True,,247.0,477.0,0.5178197064989518,borderline
+R098,NIH,test,Non_Cardiomegaly/00001899_000.png,PA,0,True,,127.0,354.0,0.3587570621468927,other
+R099,NIH,test,Cardiomegaly/00026225_000.png,PA,1,True,,189.0,376.0,0.5026595744680851,borderline
+R100,NIH,test,Non_Cardiomegaly/00000506_011.png,PA,0,False,mask jantung kosong/kecil,,,,qc_fail

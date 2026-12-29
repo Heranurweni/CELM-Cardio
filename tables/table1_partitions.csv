@@ -1,0 +1,6 @@
+split,non_cardio,cardio,images,patients,cardio_pct
+train,1785,666,2451,1991,27.2
+val,306,107,413,332,25.9
+meta,450,152,602,499,25.2
+test,459,169,628,498,26.9
+total,3000,1094,4094,3320,26.7

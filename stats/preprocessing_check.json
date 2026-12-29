@@ -1,0 +1,304 @@
+{
+ "tensorflow": "2.21.0",
+ "keras": "3.13.2",
+ "preprocess_efficientnet": [
+  [
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   255.0,
+   255.0,
+   255.0
+  ],
+  [
+   255.0,
+   128.0,
+   0.0
+  ],
+  [
+   124.0,
+   116.0,
+   104.0
+  ]
+ ],
+ "preprocess_densenet": [
+  [
+   -2.1178998947143555,
+   -2.0357000827789307,
+   -1.8043999671936035
+  ],
+  [
+   2.2488999366760254,
+   2.4286000728607178,
+   2.640000104904175
+  ],
+  [
+   2.2488999366760254,
+   0.20520000159740448,
+   -1.8043999671936035
+  ],
+  [
+   0.00559999980032444,
+   -0.004900000058114529,
+   0.008200000040233135
+  ]
+ ],
+ "preprocess_resnet_v2": [
+  [
+   -1.0,
+   -1.0,
+   -1.0
+  ],
+  [
+   1.0,
+   1.0,
+   1.0
+  ],
+  [
+   1.0,
+   0.0038999998942017555,
+   -1.0
+  ],
+  [
+   -0.027499999850988388,
+   -0.09019999951124191,
+   -0.1843000054359436
+  ]
+ ],
+ "input_layers_eff": [
+  {
+   "class": "InputLayer",
+   "name": "input_cxr"
+  },
+  {
+   "class": "Rescaling",
+   "name": "rescaling",
+   "scale": 0.003922,
+   "offset": 0.0
+  },
+  {
+   "class": "Normalization",
+   "name": "normalization",
+   "mean": [
+    0.48500001430511475,
+    0.4560000002384186,
+    0.4059999883174896
+   ],
+   "variance": [
+    0.2290000021457672,
+    0.2240000069141388,
+    0.22499999403953552
+   ]
+  },
+  {
+   "class": "Rescaling",
+   "name": "rescaling_1",
+   "scale": [
+    2.089692,
+    2.112886,
+    2.108185
+   ],
+   "offset": 0.0
+  },
+  {
+   "class": "ZeroPadding2D",
+   "name": "stem_conv_pad"
+  },
+  {
+   "class": "Conv2D",
+   "name": "stem_conv"
+  },
+  {
+   "class": "BatchNormalization",
+   "name": "stem_bn"
+  },
+  {
+   "class": "Activation",
+   "name": "stem_activation"
+  }
+ ],
+ "input_layers_den": [
+  {
+   "class": "InputLayer",
+   "name": "input_cxr"
+  },
+  {
+   "class": "ZeroPadding2D",
+   "name": "zero_padding2d"
+  },
+  {
+   "class": "Conv2D",
+   "name": "conv1_conv"
+  },
+  {
+   "class": "BatchNormalization",
+   "name": "conv1_bn"
+  },
+  {
+   "class": "Activation",
+   "name": "conv1_relu"
+  },
+  {
+   "class": "ZeroPadding2D",
+   "name": "zero_padding2d_1"
+  },
+  {
+   "class": "MaxPooling2D",
+   "name": "pool1"
+  },
+  {
+   "class": "BatchNormalization",
+   "name": "conv2_block1_0_bn"
+  }
+ ],
+ "input_layers_res": [
+  {
+   "class": "InputLayer",
+   "name": "input_cxr"
+  },
+  {
+   "class": "ZeroPadding2D",
+   "name": "conv1_pad"
+  },
+  {
+   "class": "Conv2D",
+   "name": "conv1_conv"
+  },
+  {
+   "class": "ZeroPadding2D",
+   "name": "pool1_pad"
+  },
+  {
+   "class": "MaxPooling2D",
+   "name": "pool1_pool"
+  },
+  {
+   "class": "BatchNormalization",
+   "name": "conv2_block1_preact_bn"
+  },
+  {
+   "class": "Activation",
+   "name": "conv2_block1_preact_relu"
+  },
+  {
+   "class": "Conv2D",
+   "name": "conv2_block1_1_conv"
+  }
+ ],
+ "reprediction": [
+  {
+   "image": "00001148_002.png",
+   "raw_min": 13.0,
+   "raw_max": 242.0,
+   "p_eff_now": 0.345151,
+   "p_eff_released": 0.345152,
+   "p_den_now": 0.663888,
+   "p_den_released": 0.663887,
+   "p_res_now": 0.616205,
+   "p_res_released": 0.616203,
+   "absdiff_eff": 1e-06,
+   "absdiff_den": 0.0,
+   "absdiff_res": 2e-06
+  },
+  {
+   "image": "00004630_001.png",
+   "raw_min": 0.0,
+   "raw_max": 216.0,
+   "p_eff_now": 0.411966,
+   "p_eff_released": 0.411966,
+   "p_den_now": 0.381786,
+   "p_den_released": 0.381788,
+   "p_res_now": 0.346072,
+   "p_res_released": 0.34607,
+   "absdiff_eff": 0.0,
+   "absdiff_den": 2e-06,
+   "absdiff_res": 2e-06
+  },
+  {
+   "image": "00004809_008.png",
+   "raw_min": 4.0,
+   "raw_max": 238.0,
+   "p_eff_now": 0.648113,
+   "p_eff_released": 0.648113,
+   "p_den_now": 0.681833,
+   "p_den_released": 0.681831,
+   "p_res_now": 0.548632,
+   "p_res_released": 0.548629,
+   "absdiff_eff": 0.0,
+   "absdiff_den": 2e-06,
+   "absdiff_res": 3e-06
+  },
+  {
+   "image": "00016034_003.png",
+   "raw_min": 0.0,
+   "raw_max": 255.0,
+   "p_eff_now": 0.444974,
+   "p_eff_released": 0.444973,
+   "p_den_now": 0.263848,
+   "p_den_released": 0.263843,
+   "p_res_now": 0.520716,
+   "p_res_released": 0.52071,
+   "absdiff_eff": 1e-06,
+   "absdiff_den": 5e-06,
+   "absdiff_res": 7e-06
+  },
+  {
+   "image": "00018769_000.png",
+   "raw_min": 0.0,
+   "raw_max": 240.0,
+   "p_eff_now": 0.2802,
+   "p_eff_released": 0.2802,
+   "p_den_now": 0.510833,
+   "p_den_released": 0.510838,
+   "p_res_now": 0.34371,
+   "p_res_released": 0.343713,
+   "absdiff_eff": 0.0,
+   "absdiff_den": 4e-06,
+   "absdiff_res": 3e-06
+  },
+  {
+   "image": "00019042_000.png",
+   "raw_min": 0.0,
+   "raw_max": 241.0,
+   "p_eff_now": 0.436862,
+   "p_eff_released": 0.436862,
+   "p_den_now": 0.042281,
+   "p_den_released": 0.042282,
+   "p_res_now": 0.446497,
+   "p_res_released": 0.446495,
+   "absdiff_eff": 0.0,
+   "absdiff_den": 0.0,
+   "absdiff_res": 2e-06
+  },
+  {
+   "image": "00028766_000.png",
+   "raw_min": 14.0,
+   "raw_max": 227.0,
+   "p_eff_now": 0.600065,
+   "p_eff_released": 0.600065,
+   "p_den_now": 0.575619,
+   "p_den_released": 0.575617,
+   "p_res_now": 0.630703,
+   "p_res_released": 0.630704,
+   "absdiff_eff": 0.0,
+   "absdiff_den": 2e-06,
+   "absdiff_res": 1e-06
+  },
+  {
+   "image": "00030339_000.png",
+   "raw_min": 0.0,
+   "raw_max": 174.0,
+   "p_eff_now": 0.38571,
+   "p_eff_released": 0.385709,
+   "p_den_now": 0.554091,
+   "p_den_released": 0.554089,
+   "p_res_now": 0.694773,
+   "p_res_released": 0.694777,
+   "absdiff_eff": 0.0,
+   "absdiff_den": 1e-06,
+   "absdiff_res": 4e-06
+  }
+ ]
+}
