@@ -1,6 +1,6 @@
 # CELM-Cardio — code and results
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23331843.svg)](https://doi.org/10.5281/zenodo.23331843)
+[![DOI](https://zenodo.org/badge/DOI/110.5281/zenodo.25739913.svg)](https://doi.org/10.5281/zenodo.25739913)
 
 Code, data splits, trained models and per-image results for:
 
